@@ -1,0 +1,10 @@
+../Core/Src/main.c:85:5:main	1
+../Core/Src/main.c:181:6:SystemClock_Config	4
+../Core/Src/main.c:242:13:MX_UART7_Init	5
+../Core/Src/main.c:290:13:MX_GPIO_Init	1
+../Core/Src/main.c:354:6:highTask_init	1
+../Core/Src/main.c:391:6:mediumTask_init	1
+../Core/Src/main.c:413:6:lowTask_init	2
+../Core/Src/main.c:447:6:MPU_Config	1
+../Core/Src/main.c:482:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:499:6:Error_Handler	1
